@@ -164,6 +164,8 @@ Reasoning: the revision is longer, and that is correct. Clarity sometimes means 
 
 ## Where this fits
 
+Apply the same clarity check to instructions in [Technical writing and documentation](/595-technical-documentation-writing). Follow the sample procedure and see whether its result tells you that you succeeded.
+
 This is the first lesson of the [Writing Craft & Rhetoric course](/subject/writing-craft-and-rhetoric). Next, [59.2 - Sentence Mechanics & Rhythm](/592-sentence-mechanics-rhythm) builds on clear sentences to control emphasis, variety, and punctuation. For concise prose and voice in an analysis setting, see [APP-12.8 — Advanced Rhetoric & Style](/app-128-advanced-rhetoric-style); for broader style practice, see [38.7 — Style & Voice: Writing Like a Pro](/387-style-voice-writing-like-a-pro). Lesson [59.7 - Editing — The Real Work](/597-editing-the-real-work) turns these moves into a full editing process.
 
 ## Sources

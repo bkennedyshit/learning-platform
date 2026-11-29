@@ -50,7 +50,7 @@ Before opening CAD:
 
 ### Stage 2: CAD Model (FreeCAD)
 
-- Create parametric assembly in FreeCAD
+- Create a parametric assembly in FreeCAD. Practice changing a driving dimension in the [FreeCAD parametric plate exercise](/337-freecad-parametric-modelling) before modelling parts that need to fit together.
 - Start with **top-level assembly** → define envelopes → model individual components
 - Import **PCB STEP files** from KiCad → check fit before printing
 - Drive critical dimensions from spreadsheet → motor dimensions, PCB standoff positions

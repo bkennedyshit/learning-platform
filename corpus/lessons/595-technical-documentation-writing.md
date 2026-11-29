@@ -13,11 +13,23 @@ objectives:
 open_source: true
 ---
 
-# 59.5 - Technical & Documentation Writing
+Learn to write technical documentation readers can follow. Use one JSON example to turn a vague procedure into steps, a success check, and an actionable error.
 
 **Technical writing** helps a reader understand or do something with a technical system: install software, call an API, run a lab procedure, configure a device, or decide between two designs. Its reader is usually in the middle of a task, often under time pressure, and reads to act. That changes the priorities from essay writing: precision over elegance, predictable structure over surprise, and one meaning per sentence. An ambiguous instruction in documentation behaves like a bug: some readers will do the wrong thing.
 
 This lesson is written for college students and professionals who write documentation, READMEs, lab procedures, or internal guides, whether or not "technical writer" is their job title. The code examples are in Python but the principles apply to any system.
+
+## A procedure you can test
+
+A draft might say, “Run the validator and fix any errors.” That leaves readers guessing which command to use and what success looks like. Give them an input, the command, and an observable result.
+
+1. In a folder you can write to, create `settings.json` with the content `{"mode":"demo"}`.
+2. In a terminal opened to that folder, run `python -m json.tool settings.json`.
+3. Confirm the command prints the same object in a formatted layout. If it cannot find the file, check the terminal's current folder. If Python reports a JSON syntax error, check the character it cites and the value immediately before it.
+
+**Test the recovery step.** Add a comma immediately before the closing brace and run the command again. A task-specific error for this exercise could say “settings.json has an extra comma after the last property. Remove the comma before the closing brace, then rerun the check.” For documentation that covers arbitrary JSON input, tell readers where to look and include this trailing comma as one possible cause.
+
+The numbered instructions belong in a how-to guide. A table of supported settings belongs in the reference. A short explanation of why JSON disallows trailing commas can be linked for readers who need it.
 
 ## Prerequisites
 
