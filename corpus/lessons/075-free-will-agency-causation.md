@@ -170,7 +170,7 @@ Persons are a distinct type of cause. When you freely act, you — as an agent �
 ## 🔗 7. Cross-links & Further Reading
 
 ### Internal
-- [07.6 - Personal Identity & Continuity](07.6---Personal-Identity-&-Continuity) — identity over time connects to moral responsibility
+- [Personal identity over time](/076-personal-identity-continuity) — use the Avery, Bea and Cam example to ask who is responsible for a promise made before their lives diverged.
 - [07.7 - AI Consciousness & Machine Sentience](07.7---AI-Consciousness-&-Machine-Sentience) — AI moral agency question
 
 ### External

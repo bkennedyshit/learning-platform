@@ -1,5 +1,5 @@
 ---
-title: "07.6 — Personal Identity & Continuity"
+title: "07.6 — Personal Identity Over Time: Memory, Body, and Fission"
 subject: "Philosophy of Mind & Consciousness"
 catalog: advanced
 audience_tier: higher-education
@@ -13,11 +13,7 @@ open_source: true
 
 *Back to [Subject_Plan](Subject_Plan) | Part of [00 - 09 - Learning Index](00---09---Learning-Index)*
 
-# 07.6 — Personal Identity & Continuity
-
-> *"We are not what we think we are. We are what we do."* — Carl Jung (paraphrase)
-
-> *"The truth is that I shall not be the person who is recomposed. The resulting person will merely be someone who is exactly like me."* — Parfit (characterising one horn of the teleporter dilemma)
+What makes you the same person over time? Compare memory and biological continuity, then use teleportation and fission to see where each account struggles.
 
 ---
 
@@ -50,7 +46,7 @@ This is the **persistence question** (diachronic identity) — identity across t
 
 - **Moral responsibility:** You are held responsible for past actions. Is "you" now the same entity that acted?
 - **Prudential concern:** You save for your future self. Does your future self deserve the same concern as yourself now?
-- **Survival:** When you go to sleep, a continuity of experience breaks. Does the waking person is the same person? What about coma, anaesthesia, profound personality change?
+- **Survival:** When you go to sleep, a continuity of experience breaks. Is the waking person the same person? What about coma, anaesthesia, profound personality change?
 
 ---
 
@@ -90,7 +86,7 @@ The legendary ship of Theseus was kept in an Athenian harbour as a monument. Ove
 
 **Application to persons:** Human cells are replaced over years. The carbon atoms in your bones today are not the atoms from your childhood. Are you still the same person?
 
-**Answer:** For persons, **psychological continuity** (memories, personality, intentions) matters more than material continuity. The Ship analogy highlights that material continuity is insufficient and possibly unnecessary.
+**Two ways to answer:** An animalist can say the living organism continued through the changes. A psychological account asks whether the person's later memories, intentions, and other mental states grew out of their earlier states. The ship case helps isolate the role of material replacement. Deciding what matters for persons takes an additional argument.
 
 ### 4.2 Teleportation (Parfit)
 
@@ -111,7 +107,9 @@ The legendary ship of Theseus was kept in an Athenian harbour as a monument. Ove
 
 Your brain is divided and each hemisphere is transplanted into a different body. Both resulting people are psychologically continuous with you.
 
-**Problem:** Identity is a one-one relation. If A = B and A = C, then B = C. But both transplantees can't both be identical to you AND be different people from each other.
+**Worked example:** Imagine Avery before surgery and two people, Bea and Cam, afterward. Both remember promising to meet a friend, intend to keep the promise, and recognise the friend. Bea and Cam then walk into different rooms. If Avery is identical to Bea and Avery is identical to Cam, the transitivity of identity implies Bea is identical to Cam. That contradicts the setup. A psychological theory of strict identity therefore needs a way to handle branching, such as requiring that only one person continues the earlier psychology.
+
+**Check your reasoning:** If Cam's transplant fails and Bea is the only survivor, which part of the argument disappears? The contradiction depended on two distinct continuers. The one-survivor case still leaves room to disagree about whether psychology or the continued organism makes someone the same person.
 
 **Parfit's response:** Fission shows that identity is not what matters. What matters is psychological continuity — and both transplantees have that. The question "which one is me" has no answer, but both transplantees survive in the way that matters.
 

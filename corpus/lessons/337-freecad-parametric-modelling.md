@@ -1,5 +1,5 @@
 ---
-title: "33.7 — FreeCAD & Parametric Modelling"
+title: "33.7 — FreeCAD Parametric Modelling: Sketches, Constraints, and Variables"
 subject: "Mechanical Engineering & Fabrication"
 catalog: advanced
 audience_tier: higher-education
@@ -13,13 +13,20 @@ open_source: true
 
 *Back to [Subject_Plan](Subject_Plan) | Part of [00 - 09 - Learning Index](00---09---Learning-Index)*
 
-# 33.7 — FreeCAD & Parametric Modelling
+Build a spreadsheet-driven plate in FreeCAD. Constrain the sketch, connect its width to a named cell, and check that the solid updates when you edit the cell.
 
-> *"Every dimension in your model should be able to answer: where did this number come from?"*
-
-FreeCAD is a free, open-source, fully parametric CAD system capable of everything from simple brackets to full mechanical assemblies. Since v1.0 (2023), the topological naming problem that plagued earlier versions has been largely resolved — FreeCAD is now a credible free alternative to Fusion 360, SolidWorks, and Inventor for mechanical design.
+FreeCAD 1.0 shipped in November 2024 with [topological naming improvements](https://blog.freecad.org/2024/11/19/freecad-version-1-0-released/) that help preserve references when upstream features change. A long feature chain can still break after major geometry edits. The exercise below starts on a base plane so it has fewer references to repair.
 
 ---
+
+## First build: a plate you can resize
+
+1. Create a spreadsheet in a new FreeCAD document. In cell B2 enter `40 mm` and set its alias to `plateWidth`. In B3 enter `3 mm` and set its alias to `plateThickness`. These expressions assume the object is named `Spreadsheet`.
+2. Create a Part Design Body and an XY-plane sketch. Draw an axis-aligned rectangle with one corner at the origin. Set its vertical side to `25 mm`. In the expression editor for the horizontal distance, enter `Spreadsheet.plateWidth`. Add the missing horizontal, vertical or origin constraints if the solver still reports free motion.
+3. Close the sketch and Pad it. Set the Pad length using the expression `Spreadsheet.plateThickness`. The solid should measure 40 × 25 × 3 mm.
+4. Change B2 to `55 mm` and recompute if needed. Check that the plate is now 55 × 25 × 3 mm. If it stays 40 mm wide, open the sketch constraint and inspect its expression. Check the spreadsheet object name, cell alias and unit.
+
+**Try it:** Change B3 to `4 mm` while leaving B2 at `55 mm`. The expected result is 55 × 25 × 4 mm. Save the editable `.FCStd` file so you can reopen it and change the dimensions again.
 
 ## 🎯 Learning Objectives
 
@@ -299,7 +306,7 @@ Fillet: 1mm on all outer edges
 - [MangoJelly FreeCAD YouTube](https://www.youtube.com/@MangoJellySolutions) — best workbench tutorials
 - [MIT IAP "How to CAD Almost Anything"](https://fab.cba.mit.edu/classes/4.140/) — from zero to FreeCAD confident
 - [FreeCAD forum (active community)](https://forum.freecad.org/)
-- [FreeCAD 1.0 release blog](https://blog.freecad.org/) — topological naming fix details
+- [FreeCAD 1.0 release announcement](https://blog.freecad.org/2024/11/19/freecad-version-1-0-released/) — topological naming improvements
 
 ---
 
