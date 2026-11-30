@@ -16,7 +16,6 @@
       <path d="M265 119Q224 152 149 177"/>
       <path d="M295 119Q336 152 411 177"/>
     </g>
-    <text x="280" y="162" font-size="14" fill="#36506a">Memories and plans persist</text>
     <g fill="#fff" stroke="#3c82bb">
       <rect x="32" y="184" width="223" height="68" rx="10"/>
       <rect x="305" y="184" width="223" height="68" rx="10"/>
@@ -28,7 +27,8 @@
     <g font-size="15" fill="#36506a">
       <text x="143.5" y="234">Remembers the promise</text>
       <text x="416.5" y="234">Remembers the promise</text>
-      <text x="280" y="281">Bea and Cam can leave the room in different directions.</text>
+      <text x="280" y="273">Both remember the promise Avery made.</text>
+      <text x="280" y="293">They can leave the room in different directions.</text>
     </g>
   </g>
 </svg>
