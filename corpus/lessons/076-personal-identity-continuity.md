@@ -28,9 +28,11 @@ What makes you the same person over time? Compare memory and biological continui
 
 ---
 
-## 🖼️ Visual Anchor
+## What happens when continuity branches?
 
-![phil__36.6-fig1](phil__36.6-fig1.svg)
+![Avery’s memories and plans continue in both Bea and Cam. Bea and Cam remain two distinct people.](personal-identity-fission.svg)
+
+The arrows trace psychological continuity. Use the diagram to follow the transitivity argument in the worked example below.
 
 ---
 
