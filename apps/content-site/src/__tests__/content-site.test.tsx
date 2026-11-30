@@ -50,6 +50,7 @@ describe('Content Site - generated corpus content', () => {
 
     const urls = sm.map((s) => s.url);
     expect(new Set(urls).size).toBe(urls.length);
+    expect(urls).toContain(`${SITE_URL}/`);
     expect(urls).toContain(`${SITE_URL}/${indexableLessons[0].slug}`);
     expect(urls).toContain(`${SITE_URL}/subject/${indexableSubjects[0].slug}`);
     for (const l of lessons.filter((x) => !x.indexable)) {

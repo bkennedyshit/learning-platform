@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 332" role="img" aria-labelledby="title desc">
+  <title id="title">Resize a spreadsheet-driven plate</title>
+  <desc id="desc">Cell B2 widens a plate from 40 to 55 millimetres. The sketch depth remains 25 millimetres. Cell B3 keeps the Pad thickness at 3 millimetres.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#175b95" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="560" height="332" rx="16" fill="#f2f6fb"/>
+  <g font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="280" y="34" font-size="22" font-weight="700" fill="#172b45">Resize a spreadsheet-driven plate</text>
+    <g fill="#fff" stroke="#3c82bb">
+      <rect x="22" y="57" width="244" height="63" rx="10"/>
+      <rect x="294" y="57" width="244" height="63" rx="10"/>
+    </g>
+    <g font-size="16" fill="#172b45" font-weight="700">
+      <text x="144" y="83">B2 · plateWidth</text>
+      <text x="416" y="83">B3 · plateThickness</text>
+    </g>
+    <g font-size="15" fill="#36506a">
+      <text x="144" y="104">40 mm → 55 mm</text>
+      <text x="416" y="104">3 mm</text>
+    </g>
+    <g fill="none" stroke="#175b95" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M144 123v26"/>
+      <path d="M416 123v26"/>
+    </g>
+    <g font-size="15" fill="#36506a">
+      <text x="144" y="172">Sketch width</text>
+      <text x="416" y="172">Pad length</text>
+    </g>
+    <path d="M22 187h516" stroke="#a2b8cf"/>
+    <rect x="74" y="207" width="120" height="75" rx="3" fill="#dbe9f7" stroke="#175b95" stroke-width="2"/>
+    <rect x="348" y="207" width="165" height="75" rx="3" fill="#dbe9f7" stroke="#175b95" stroke-width="2"/>
+    <path d="M209 244h120" fill="none" stroke="#175b95" stroke-width="2" marker-end="url(#arrow)"/>
+    <g font-size="16" font-weight="700" fill="#172b45">
+      <text x="134" y="300">40 × 25 × 3 mm</text>
+      <text x="430.5" y="300">55 × 25 × 3 mm</text>
+    </g>
+    <text x="280" y="321" font-size="14" fill="#36506a">The depth stays 25 mm. The thickness stays 3 mm.</text>
+  </g>
+</svg>

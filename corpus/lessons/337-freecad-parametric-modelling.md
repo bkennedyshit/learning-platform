@@ -39,9 +39,11 @@ FreeCAD 1.0 shipped in November 2024 with [topological naming improvements](http
 
 ---
 
-## 🖼️ Visual Anchor
+## How the plate dimensions update
 
-![mech__34.7-fig1](mech__34.7-fig1.svg)
+![The spreadsheet controls sketch width and Pad length. Changing plateWidth from 40 to 55 millimetres widens the plate. The 25 millimetre depth and 3 millimetre thickness stay fixed.](freecad-plate-workflow.svg)
+
+Follow the width from spreadsheet cell B2 to the sketch constraint. Cell B3 drives the Pad length. The sketch still sets the depth independently.
 
 ---
 

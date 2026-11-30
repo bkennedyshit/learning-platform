@@ -5,6 +5,8 @@ import { getSubjects } from "../lib/manifest";
 // Page-level canonical for the home page only. The root layout deliberately has none, so lesson, hub and
 // resource pages keep their own canonicals instead of inheriting "/".
 export const metadata: Metadata = {
+  title: { absolute: "NEPA Learning | Free Lessons and Practice" },
+  description: "Explore free lessons and practice exercises from elementary math to engineering, philosophy, and technical writing.",
   alternates: { canonical: "/" },
 };
 
@@ -12,6 +14,24 @@ const CATALOG_LABELS: Record<string, string> = {
   advanced: "Advanced / Higher-Ed",
   k12: "K-12",
 };
+
+const STARTER_LESSONS = [
+  {
+    href: "/337-freecad-parametric-modelling",
+    title: "Build a plate in FreeCAD",
+    description: "Use a spreadsheet to resize a 3D model and check the result.",
+  },
+  {
+    href: "/076-personal-identity-continuity",
+    title: "What makes someone the same person over time?",
+    description: "Compare memory and biological continuity with a fission thought experiment.",
+  },
+  {
+    href: "/595-technical-documentation-writing",
+    title: "Write instructions readers can verify",
+    description: "Turn a real one-line build instruction into a procedure with a success check.",
+  },
+];
 
 const DONATION_URL = "https://www.paypal.com/ncp/payment/CBYSHV6MWPPCY";
 
@@ -103,13 +123,12 @@ export default async function Home() {
       <section className="hero">
         <div className="container hero__inner">
           <div className="hero__copy">
-            <span className="hero__eyebrow">Open learning library</span>
             <h1 className="hero__title">
-              Serious lessons with the energy of a great classroom.
+              Free lessons and practice from NEPA Learning
             </h1>
             <p className="hero__sub">
-              {subjects.length} subjects and {totalLessons.toLocaleString()} lessons across math, science,
-              engineering, languages, code, and the humanities, built for focused study instead of filler.
+              Study math, science, engineering, programming, languages, and the humanities at your own pace.
+              Choose a subject below or start with a worked example.
             </p>
             <div className="hero__actions">
               <a href="#catalog" className="btn">Browse the catalog</a>
@@ -136,6 +155,20 @@ export default async function Home() {
           <div><strong>{totalLessons.toLocaleString()}</strong><span>lessons</span></div>
           <div><strong>{advanced.length}</strong><span>advanced tracks</span></div>
           <div><strong>{k12.length}</strong><span>K-12 paths</span></div>
+        </div>
+      </section>
+
+      <section className="container section" aria-labelledby="starter-lessons-heading">
+        <div className="section__head">
+          <h2 id="starter-lessons-heading">Start with a worked lesson</h2>
+        </div>
+        <div className="subject-grid">
+          {STARTER_LESSONS.map((lesson) => (
+            <Link key={lesson.href} href={lesson.href} prefetch={false} className="subject-card" style={{ minHeight: 0 }}>
+              <h3 className="subject-card__title" style={{ flex: "none" }}>{lesson.title}</h3>
+              <p style={{ margin: 0 }}>{lesson.description}</p>
+            </Link>
+          ))}
         </div>
       </section>
 

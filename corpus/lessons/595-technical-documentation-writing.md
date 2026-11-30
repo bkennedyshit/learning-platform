@@ -91,6 +91,29 @@ Write the Docs describes **docs as code** as "writing documentation with the sam
 
 ## Worked examples
 
+### From the NEPA Learning build guide
+
+NEPA Learning's content generator reads the lesson files and produces the data used to render this site. The original run instruction is a single line in the generator's source comment.
+
+> Run from apps/content-site: node scripts/generate-content.mjs
+
+That line gives a maintainer the folder and command. A contributor seeing the project for the first time also needs to know what to prepare, what the command writes, and how to confirm a particular lesson made it in.
+
+**Revised procedure**
+
+1. Open a terminal in the root of the Learning Platform repository, with Node.js available.
+2. Enter the content site directory by running `cd apps/content-site`. If this is a fresh checkout, run `npm install` to install that app's dependencies.
+3. Run `node scripts/generate-content.mjs`. Wait for it to finish and look for the `Output:` line naming `src/generated/content.json`. The path separators can differ by operating system.
+4. Still in `apps/content-site`, run the following check for this very lesson.
+
+   ```shell
+   node -p "require('./src/generated/content.json').lessons['595-technical-documentation-writing'].indexable"
+   ```
+
+   The expected output is `true`. That value means the lesson passed the site's own publication check for search eligibility. Google reports its indexing decision separately in Search Console.
+
+If the generator reports that it cannot find the `marked` package, confirm your terminal is in `apps/content-site` and install the app's dependencies there. If the output file exists but the lesson lookup fails, confirm the Markdown filename in `corpus/lessons` and rerun the generator. This check gives the contributor a specific artifact and a specific value to inspect.
+
 ### Example 1: Splitting a mixed README section
 
 **Illustrative draft section** for a fictional command-line tool, `csvtidy`:
